@@ -1,0 +1,17 @@
+# 缓存和临时文件
+.cache/
+.cache/
+__pycache__/
+*.pyc
+*.jsonl
+node_modules/
+
+# 虚拟环境
+skills/*/.venv/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# debug
+debug_test.txt

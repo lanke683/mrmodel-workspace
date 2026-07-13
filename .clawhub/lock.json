@@ -1,0 +1,374 @@
+{
+  "version": 1,
+  "skills": {
+    "self-improving-agent": {
+      "version": "4.0.1",
+      "installedAt": 1783773868151,
+      "registry": "https://clawhub.ai",
+      "ownerHandle": "pskoett",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "441c81d7fde117ec7f77cbbefbe91c6514c053525a2f62f8796b73c3634f9907",
+        "integrity": "sha256-RByB1/3hF+x/d8u+++kcZRTAU1JaL2L4eWtzw2NPmQc="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "d27e7def38c5f31a17ad06846b92c76f58da4de21d6cfb25e0dfa75b8594bac9"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": true,
+        "decision": "pass",
+        "reasons": [],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/self-improving-agent/card?ownerHandle=pskoett&version=4.0.1",
+          "sha256": "7a1900de438824e74c192688717d51d80db68bd3c5834ee0805950437f961ab9",
+          "size": 2374,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "4ead3aab2b11589f11799be4a2259e81638cec2edb2834b4fb33eabae48d352a",
+          "bundleFingerprints": [
+            "a1b20ebc9005600224d92410a0325aeacd895e28476587d6846d94ca22503925",
+            "17935760848c8827420e725ee46c9b87f95fe42a7a3044062df61d580bea3279",
+            "79fe4bd4dec0ff8f2234dbe2eb85e5b0a2ad578efb78a81a29ab947a1b8de544"
+          ],
+          "files": [
+            {
+              "path": "CHANGELOG.md",
+              "size": 6416,
+              "sha256": "1b171f395578721311a7b90b262941a53c7d5291523d161b43439d17a8df197a",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/uninstall.md",
+              "size": 1891,
+              "sha256": "c569a88473ac0187e0d9dde1686eb24efe4666d84af2a149b5fb8e99b7a99828",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/examples.md",
+              "size": 8287,
+              "sha256": "ba521451abf0f1cc774b061894c94689390dafa3ce3905f63d5fa6f860a5e3b8",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "references/openclaw-integration.md",
+              "size": 9602,
+              "sha256": "a2792cf5addb7a05ba72416ecf7ddd19e8d5f5ee5811e6d68030402ac963bdfb",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "hooks/openclaw/handler.test.js",
+              "size": 8921,
+              "sha256": "3047f4239bc3eadcb8f12cc3515f946e86b16cb482de82ae900e5b994c403e69",
+              "contentType": "text/javascript"
+            },
+            {
+              "path": "hooks/openclaw/handler.js",
+              "size": 13741,
+              "sha256": "b94261dce2de54ba6bd1d6aca48d9ef11236cbe7396bd37354daa218e0ceecf3",
+              "contentType": "text/javascript"
+            },
+            {
+              "path": "hooks/openclaw/HOOK.md",
+              "size": 2465,
+              "sha256": "2ae0820cc5cad75d9ecce8cfc6a9c4c8baafcb4c96f820bf85f3a0e7ff2364f5",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "hooks/openclaw/handler.ts",
+              "size": 14615,
+              "sha256": "35f8ccd18d6979b4bacfbf1841f4f0965193ed694e46fa6cee67994f3ac838ba",
+              "contentType": "application/typescript"
+            },
+            {
+              "path": "scripts/extract-skill.sh",
+              "size": 5293,
+              "sha256": "d9af3d6f2cde0eeb3c0a85b898828656c1c6d9d51f61ba38f9801030424f5147",
+              "contentType": "text/x-sh"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 21091,
+              "sha256": "d27e7def38c5f31a17ad06846b92c76f58da4de21d6cfb25e0dfa75b8594bac9",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "assets/FEATURE_REQUESTS.md",
+              "size": 84,
+              "sha256": "a6291573936034efaad57b43b6f57bdb35ed627f01ce9309b2c781da63563c37",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "assets/ERRORS.md",
+              "size": 75,
+              "sha256": "731f4a26fee7074d11e999920e5c3ca63b0e025b75a4d9966429ee88a2cb5988",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "assets/SKILL-TEMPLATE.md",
+              "size": 3407,
+              "sha256": "3ee008f80d53e0e576f7e747ac4c4e040ff659f02d3f5689a95524a3696e4881",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "assets/LEARNINGS.md",
+              "size": 1135,
+              "sha256": "58b31d4cda7d1f2a6fdaf1aff06f45288e6cb0161dd1ed1bf2152c7f8c3c88da",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "clean",
+          "passed": true,
+          "rawStatus": "clean",
+          "verdict": "benign",
+          "confidence": "high",
+          "summary": "This skill keeps local learning notes and can optionally scan ended OpenClaw sessions for error snippets, but those behaviors are disclosed, local, and aligned with its purpose.",
+          "model": "gpt-5.5",
+          "checkedAt": 1783651483539,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.26",
+              "checkedAt": 1783258083689
+            },
+            "virusTotal": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "verdict": null,
+              "analysis": null,
+              "source": "engines",
+              "scanner": null,
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 65
+              },
+              "checkedAt": 1783262706793
+            },
+            "skillSpector": {
+              "status": "suspicious",
+              "rawStatus": "suspicious",
+              "score": 87,
+              "severity": "CRITICAL",
+              "recommendation": "DO_NOT_INSTALL",
+              "issueCount": 7,
+              "scannerVersion": "2.3.5",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1783651458536
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    },
+    "stock-analysis": {
+      "version": "6.2.0",
+      "installedAt": 1783954184317,
+      "registry": "https://clawhub.ai",
+      "ownerHandle": "udiedrichsen",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "0a967cef6bca56306ba2d6b8e74d927ae188dc2f9d9ec5c25d245ed73c137eea",
+        "integrity": "sha256-CpZ872vKVjBrota4502SeuGI3C+dnsXCXSRe1zwTfuo="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "6ae566bdf7f099f0926c58966a5d9d11531c366264217237de281387bf47964d"
+      },
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": false,
+        "decision": "fail",
+        "reasons": [
+          "security.status_not_clean"
+        ],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/stock-analysis/card?ownerHandle=udiedrichsen&version=6.2.0",
+          "sha256": "85838621b71d1b2a9483a98acbc0df00214eaf7294c0ea4d213d2ddadf43b083",
+          "size": 2806,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "41c5c6ff275dc49cd846457c7c9c33996e91ff380a464ab1aaef4438988ff2dd",
+          "bundleFingerprints": [
+            "2ef91277d7a4bb82d883f3f73b17d1d3bc50368611c1220679ec3827b7e4c380",
+            "cecaf7a68a45672b0d0317860ec7739b21377e6d0891ea94f03625a2bebc117b"
+          ],
+          "files": [
+            {
+              "path": "App-Plan.md",
+              "size": 14708,
+              "sha256": "98276ba3eb8d91373827e7941abf66e3b1affb684fc8dc758721ba49d50d9f31",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "README.md",
+              "size": 6390,
+              "sha256": "899b51e9272962824c9f789f493224410fed6b87f2df7dbdf3f05d0d1edc617c",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "SKILL.md",
+              "size": 8230,
+              "sha256": "6ae566bdf7f099f0926c58966a5d9d11531c366264217237de281387bf47964d",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "TODO.md",
+              "size": 12848,
+              "sha256": "3e3cc7022797587ee8298e1a0503bebf4a3494c9ebda15a9f951799a7b310682",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "docs/ARCHITECTURE.md",
+              "size": 16594,
+              "sha256": "b2a86717592fd7f719cbc1022711cd03af4f5dcfd709c738d049f7c0de0b3856",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "docs/CONCEPT.md",
+              "size": 9101,
+              "sha256": "3df36f8710cb6e64d3f0bc3c091b1c70e7eac979ba352f46fa4ac09b865c5517",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "docs/HOT_SCANNER.md",
+              "size": 5865,
+              "sha256": "0c42df93f631b30f834d3eff27805650965b62afdf855e7e40d950415dc2666b",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "docs/README.md",
+              "size": 2405,
+              "sha256": "86c36fdce36c7c9ebb52f70966b16bdfe17016a54a4861932fc01d4b8c711912",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "docs/USAGE.md",
+              "size": 8898,
+              "sha256": "9cc1aada593ae985ea755003eafed3a8f564f1af77853501c89ac48439cf9174",
+              "contentType": "text/markdown"
+            },
+            {
+              "path": "scripts/analyze_stock.py",
+              "size": 89930,
+              "sha256": "24e05932926903ccee7e8fb5c621da5d354ae01857a020e26e77bdcb37df345a",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/dividends.py",
+              "size": 13130,
+              "sha256": "f7345eda9b5eb164502cd770fedf6230bdc9eaabc2d949d9b48b1ab02d4f4169",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/hot_scanner.py",
+              "size": 24620,
+              "sha256": "9a0f9d57a2cc919b351e210072a061b58deaca47294b0ce67dc5bbb7839741f5",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/portfolio.py",
+              "size": 18897,
+              "sha256": "2ef732f6c0a0a9bff4ed016d75007c44d2ddd43a52bd5e25ca8716a56355523a",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/rumor_scanner.py",
+              "size": 11578,
+              "sha256": "315360567ac98f7edae0c9e448360ee4bdecfe3463b07954481a95c17c12dd5a",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/test_stock_analysis.py",
+              "size": 11958,
+              "sha256": "2fe52876bdc2aa5f8dda67a7230b3b798ebdb0ccbc426c9aa959237310fe255c",
+              "contentType": "text/plain"
+            },
+            {
+              "path": "scripts/watchlist.py",
+              "size": 11542,
+              "sha256": "342730d649fb27e3a179adebd8842b236658c4cf706cccf32e42c3c133c42dac",
+              "contentType": "text/plain"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "suspicious",
+          "passed": false,
+          "rawStatus": "suspicious",
+          "verdict": "suspicious",
+          "confidence": "high",
+          "summary": "This is a coherent stock-analysis skill, but its optional Twitter/X scanners ask users to expose live session cookies to an external CLI with broader credential handling than the feature warrants.",
+          "model": "gpt-5.5",
+          "checkedAt": 1783650837451,
+          "signals": {
+            "staticScan": {
+              "status": "clean",
+              "rawStatus": "clean",
+              "reasonCodes": [],
+              "summary": "No suspicious patterns detected.",
+              "engineVersion": "v2.4.5",
+              "checkedAt": 1777524890660
+            },
+            "virusTotal": {
+              "status": "suspicious",
+              "rawStatus": "suspicious",
+              "verdict": "suspicious",
+              "analysis": "Type: OpenClaw Skill\nName: stock-analysis\nVersion: 6.2.0\n\nThe skill is classified as suspicious due to its reliance on an external, user-installed `bird` CLI tool for Twitter/X integration, as detailed in `SKILL.md`, `README.md`, `scripts/hot_scanner.py`, and `scripts/rumor_scanner.py`. This external dependency introduces a supply chain risk, as the security of the skill becomes dependent on the security of the `bird` binary. Furthermore, the skill instructs users to manually extract sensitive `AUTH_TOKEN` and `CT0` session cookies from their browser and store them in a `.env` file, which are then loaded by the Python scripts and passed to the `bird` CLI. While the skill's own code does not appear to intentionally exfiltrate these credentials, this practice exposes sensitive user session tokens to an external binary, significantly increasing the attack surface and potential for unauthorized access if the `bird` CLI or the user's environment is compromised.",
+              "source": "palm",
+              "scanner": "code_insight",
+              "engineStats": {
+                "harmless": 0,
+                "malicious": 0,
+                "suspicious": 0,
+                "undetected": 65
+              },
+              "checkedAt": 1779159738721
+            },
+            "skillSpector": {
+              "status": "suspicious",
+              "rawStatus": "suspicious",
+              "score": 100,
+              "severity": "CRITICAL",
+              "recommendation": "DO_NOT_INSTALL",
+              "issueCount": 19,
+              "scannerVersion": "2.3.5",
+              "summary": null,
+              "error": null,
+              "checkedAt": 1783650791941
+            },
+            "dependencyRegistry": null
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    }
+  }
+}

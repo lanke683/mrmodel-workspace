@@ -30,6 +30,22 @@
 - 问港股/行情时**先用它取数**，不要再从新闻里转述二手点位（曾误把富途延时数据说成"现价"）
 - 输出自带数据源时间戳，便于判断新鲜度
 
+### mx-data 技能（东方财富妙想） <!-- project: github.com/lanke683/mrmodel-workspace -->
+
+- **2026-09-21 装**，位于 `~/.openclaw/workspace/skills/mx-data/`（`openclaw skills list` 显示 ✓ ready）
+- 用法：`python3 mx_data.py "智谱主力资金流向"`（自然语言问句），产出 xlsx + description.txt + raw.json 到 `~/.openclaw/workspace/mx_data/output/`
+- **密钥**：`MX_APIKEY` 存于 `~/.openclaw/.env`（权限 600）。**改完 .env 必须 `openclaw gateway restart` 才生效**
+- **能力互补**：`hk_quotes.py` = 实时快照；`mx-data` = 每日收盘序列 + **主力资金流向** + 财务指标 + 股东结构 + 关联关系
+- 之前拿不到的资金流向数据，现在能自己查，不用等新闻转述
+- 注意：别一次查太大范围（如某股3年每日价），返回量会撑爆上下文
+
+### 安全教训 <!-- project: github.com/lanke683/mrmodel-workspace -->
+
+- **2026-09-21 误打印 API 密钥**：用 `${MX_APIKEY:-NOT set}` 检查变量，结果该写法在变量已设置时展开成**真实值**，把密钥打进了会话记录。
+- **铁律**：检查密钥存在性只能用 `[ -n "$VAR" ]`；**任何展开值的写法（`${VAR:-...}`/`echo $VAR`/`env`/`set`）都不得用于密钥**。
+- 密钥一旦进入会话上下文，同时存在于本地记录 + **模型服务商日志**，只能靠轮换解决。
+- 教训详情见 `.learnings/ERRORS.md`
+
 ### 历史教训 <!-- project: github.com/lanke683/mrmodel-workspace -->
 
 - **7月无法联网**：`web_search` 反复报 `disabled or no provider is available`（7/10 报错74次、7/13 报错52次）

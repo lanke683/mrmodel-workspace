@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "eastmoney-fin-search",
+  "ownerHandle": "qqk000",
+  "installedAt": 1790012975284,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "4416de23d21f561aa5a94c493d425c3ad0586251966a483285327bf8082e3042",
+    "integrity": "sha256-RBbeI9IfVhqlqUxJPUJcOtBYYlGWakgyhTJ7+AguMEI="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "9ba3c72be35efcfdd7fab58ad0f943e30489b32d229936048946b1b2e7bc816b"
+  },
+  "fileTreeSha256": "sha256:a65177b07f7a8e80bb7b11e7183de69412e4a0779c7a26128198284a584ee743",
+  "installedVersion": "1.0.5"
+}

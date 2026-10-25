@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "eastmoney-select-stock",
+  "ownerHandle": "qqk000",
+  "installedAt": 1790141698567,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "f1b1081b983bf137c0feee22a586da5db67f28c9db132f0a0c402f6756dda0e0",
+    "integrity": "sha256-8bEIG5g78TfA/u4ipYbaXbZ/KMnbEy8KDEAvZ1bdoOA="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "e300a2476f49ddd083990b17de350f6d942d1457283011de542c95031688eab2"
+  },
+  "fileTreeSha256": "sha256:b3266bd60a37d1a384a7d7aa27b3860e7bb05d9b8c404b2dd7fd591b379307de",
+  "installedVersion": "1.0.4"
+}
